@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//panich-calendar//january-2027//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ตารางเรียนอื่นๆ - พณิช ม.ค. 2570
+X-WR-TIMEZONE:Asia/Bangkok
+BEGIN:VTIMEZONE
+TZID:Asia/Bangkok
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+TZNAME:+07
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:jan-06-case-conference-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270106T133000
+DTEND;TZID=Asia/Bangkok:20270106T163000
+SUMMARY:Case Conference
+DESCRIPTION:R1 มช ปวันรัตน์ · อ.ปองปรีดา · ห้องประชุม นพ.เกียรติภูมิ วงศ์รจิต (OPD)
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-07-case-interview-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270107T140000
+DTEND;TZID=Asia/Bangkok:20270107T150000
+SUMMARY:สอบ Case Interview
+DESCRIPTION:อ.การันต์ และ อ.วงศ์พัฒน์
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-11-topic-consult-liaison-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270111T133000
+DTEND;TZID=Asia/Bangkok:20270111T153000
+SUMMARY:Topic: Consult Liaison
+DESCRIPTION:ผู้นำเสนอ R2 สุทธิพัฒน์ · อ.ตะวัน · ห้องประชุม นพ.เกียรติภูมิ วงศ์รจิต (OPD)
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-14-prite-69-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270114T130000
+DTEND;TZID=Asia/Bangkok:20270114T160000
+SUMMARY:สอบ PRITE 69
+DESCRIPTION:ห้องประชุมคุณพุ่ม ชั้น 1 อาคารอุบลรัตนราชกัญญา
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-19-topic-ethics-and-professionalism-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270119T133000
+DTEND;TZID=Asia/Bangkok:20270119T153000
+SUMMARY:Topic: Ethics and Professionalism
+DESCRIPTION:ผู้นำเสนอ R1 สรวิชญ์ · อ.กันติชา · ห้องประชุม นพ.เกียรติภูมิ วงศ์รจิต (OPD)
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-21-case-conference-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270121T133000
+DTEND;TZID=Asia/Bangkok:20270121T163000
+SUMMARY:Case Conference
+DESCRIPTION:R1 มช สุรพัศ · อ.วงศ์พัฒน์ · ห้องประชุม นพ.เกียรติภูมิ วงศ์รจิต (OPD)
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-25-group-therapy-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270125T133000
+DTEND;TZID=Asia/Bangkok:20270125T143000
+SUMMARY:Group Therapy
+DESCRIPTION:ผู้นำเสนอ R3 วริยดา · ตึกกรุณา ชั้น 3
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-27-noon-report-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270127T133000
+DTEND;TZID=Asia/Bangkok:20270127T143000
+SUMMARY:Noon Report
+DESCRIPTION:อ.การันตร์ · ห้องประชุม นพ.เกียรติภูมิ วงศ์รจิต (OPD)
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-27-journal-club-2-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270127T143000
+DTEND;TZID=Asia/Bangkok:20270127T163000
+SUMMARY:Journal Club
+DESCRIPTION:อ.การันตร์ · ผู้นำเสนอ R3 วริยดา · ห้องประชุม นพ.เกียรติภูมิ วงศ์รจิต (OPD)
+CATEGORIES:ตารางเรียน (ไม่ใช่ Basic sci)
+COLOR:darkviolet
+END:VEVENT
+END:VCALENDAR
