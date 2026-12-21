@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//panich-calendar//january-2027//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basic sci - พณิช ม.ค. 2570
+X-WR-TIMEZONE:Asia/Bangkok
+BEGIN:VTIMEZONE
+TZID:Asia/Bangkok
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+TZNAME:+07
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:jan-05-basic-sci-human-development-through-the-life-cycle-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270105T130000
+DTEND;TZID=Asia/Bangkok:20270105T150000
+SUMMARY:Basic sci: Human development through the life cycle
+DESCRIPTION:ผศ.พญ.ณันน์ทพร การเวกปัญญาวงศ์ · ห้องประชุมจำลองฯ (315) ชั้น 3 ภาควิชาจิตเวชศาสตร์
+CATEGORIES:Basic sci
+COLOR:dodgerblue
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-08-core-lecture-community-psychiatry-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270108T090000
+DTEND;TZID=Asia/Bangkok:20270108T103000
+SUMMARY:Core Lecture: Community Psychiatry
+CATEGORIES:Basic sci
+COLOR:dodgerblue
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-08-basic-sci-normality-and-mental-health-positive-psychology-2-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270108T130000
+DTEND;TZID=Asia/Bangkok:20270108T150000
+SUMMARY:Basic sci: Normality and Mental Health, Positive Psychology
+DESCRIPTION:ผศ.นพ.อวิรุทธ์ อุ่นอารมย์ · ห้องประชุมจำลองฯ (315) ชั้น 3 ภาควิชาจิตเวชศาสตร์
+CATEGORIES:Basic sci
+COLOR:dodgerblue
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-12-basic-sci-contributions-of-sociocultural-science-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270112T130000
+DTEND;TZID=Asia/Bangkok:20270112T150000
+SUMMARY:Basic sci: Contributions of Sociocultural Science
+DESCRIPTION:ผศ.พญ.ปุณย์จารี วิริยโกศล · ห้องประชุมจำลองฯ (315) ชั้น 3 ภาควิชาจิตเวชศาสตร์
+CATEGORIES:Basic sci
+COLOR:dodgerblue
+END:VEVENT
+END:VCALENDAR
