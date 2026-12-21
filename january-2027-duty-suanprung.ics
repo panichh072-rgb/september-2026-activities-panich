@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//panich-calendar//january-2027//TH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:เวรสวนปรุง - พณิช ม.ค. 2570
+X-WR-TIMEZONE:Asia/Bangkok
+BEGIN:VTIMEZONE
+TZID:Asia/Bangkok
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+TZNAME:+07
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:jan-01-1st-call-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270101T080000
+DTEND;TZID=Asia/Bangkok:20270102T080000
+SUMMARY:เวร 1st call (วันหยุด)
+DESCRIPTION:วันหยุดราชการ · ตามตารางเวร Resident ส่วนปรุง · 2nd call: ญาสุมินทร์
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-06-1st-call-2-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270106T163000
+DTEND;TZID=Asia/Bangkok:20270107T080000
+SUMMARY:เวร 1st call (วันธรรมดา)
+DESCRIPTION:ตามตารางเวร Resident ส่วนปรุง · 2nd call: ณปภัช
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-10-1st-call-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270110T080000
+DTEND;TZID=Asia/Bangkok:20270111T080000
+SUMMARY:เวร 1st call (วันหยุด)
+DESCRIPTION:วันหยุดราชการ · ตามตารางเวร Resident ส่วนปรุง · 2nd call: สุทธิพัฒน์
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-14-1st-call-2-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270114T163000
+DTEND;TZID=Asia/Bangkok:20270115T080000
+SUMMARY:เวร 1st call (วันธรรมดา)
+DESCRIPTION:ตามตารางเวร Resident ส่วนปรุง · 2nd call: หทัยรัตน์
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-18-1st-call-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270118T163000
+DTEND;TZID=Asia/Bangkok:20270119T080000
+SUMMARY:เวร 1st call (วันธรรมดา)
+DESCRIPTION:ตามตารางเวร Resident ส่วนปรุง · 2nd call: ณปภัช
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-22-1st-call-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270122T163000
+DTEND;TZID=Asia/Bangkok:20270123T080000
+SUMMARY:เวร 1st call (วันธรรมดา)
+DESCRIPTION:ตามตารางเวร Resident ส่วนปรุง · 2nd call: ดวงกมล
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-26-1st-call-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270126T163000
+DTEND;TZID=Asia/Bangkok:20270127T080000
+SUMMARY:เวร 1st call (วันธรรมดา)
+DESCRIPTION:ตามตารางเวร Resident ส่วนปรุง · 2nd call: สุทธิพัฒน์
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+BEGIN:VEVENT
+UID:jan-30-1st-call-1-2027@codex
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Asia/Bangkok:20270130T080000
+DTEND;TZID=Asia/Bangkok:20270131T080000
+SUMMARY:เวร 1st call (วันหยุด)
+DESCRIPTION:วันหยุดราชการ · ตามตารางเวร Resident ส่วนปรุง · 2nd call: ดวงกมล
+CATEGORIES:เวรสวนปรุง
+COLOR:crimson
+END:VEVENT
+END:VCALENDAR
